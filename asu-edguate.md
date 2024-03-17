@@ -35,7 +35,7 @@ Edugate is a skills and competency marketplace that aims to revolutionize skills
 
 * 1 . the material on ur Desktop
 
-# Supmet Assigmant
+# Supmet Assignment
 ![Capture4](https://github.com/MahmoudAyman2/Mahmoud/assets/163130879/cdc9ee79-b9bb-468f-a364-2fe94468c12e)
 
  * 1 .Add submission
